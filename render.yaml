@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: yellow-roboradar
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: REFRESH_INTERVAL_MS
+        value: "60000"
+      - key: SERPER_API_KEY
+        sync: false
+      - key: TAVILY_API_KEY
+        sync: false
+      - key: META_GRAPH_ACCESS_TOKEN
+        sync: false
+      - key: APIFY_API_TOKEN
+        sync: false

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">STEM Radar India &amp; Kerala</string>
+    <string name="title_activity_main">STEM Radar India &amp; Kerala</string>
+    <string name="package_name">in.stemradar.app</string>
+    <string name="custom_url_scheme">in.stemradar.app</string>
+</resources>

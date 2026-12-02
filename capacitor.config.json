@@ -1,0 +1,8 @@
+{
+  "appId": "in.stemradar.app",
+  "appName": "STEM Radar India & Kerala",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
